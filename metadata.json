@@ -1,0 +1,6 @@
+{
+  "name": "Skill Card",
+  "description": "A digital passport for your skills — build verifiable Skill Cards, link projects and certifications, and share your engineering or design identity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

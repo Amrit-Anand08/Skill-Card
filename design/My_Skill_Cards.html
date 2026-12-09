@@ -1,0 +1,561 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Skill Cards — Skill Card</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="56a560df39244e18===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#4338CA',
+        'success': '#0F766E',
+        'on-success': '#FFFFFF',
+        'success-container': '#CCFBF1',
+        'on-success-container': '#115E59',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#92400E',
+        'light-primary': '#2A14B4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E3DFFF',
+        'light-on-primary-container': '#100069',
+        'light-secondary': '#5A5893',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F2EFFF',
+        'light-on-secondary-container': '#2C2961',
+        'light-tertiary': '#692400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCD',
+        'light-on-tertiary-container': '#360F00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCFCFB',
+        'light-on-background': '#1B1B23',
+        'light-surface': '#FCFCFB',
+        'light-surface-dim': '#E4E1ED',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F7F8',
+        'light-surface-container': '#F1F1F4',
+        'light-surface-container-high': '#EAEAEF',
+        'light-surface-container-highest': '#E4E1ED',
+        'light-on-surface': '#1B1B23',
+        'light-surface-variant': '#E4E0F3',
+        'light-on-surface-variant': '#464554',
+        'light-outline': '#777586',
+        'light-outline-variant': '#E2E2E8',
+        'light-inverse-surface': '#1B1B23',
+        'light-inverse-on-surface': '#F3EFFB',
+        'light-inverse-primary': '#C3C0FF',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#1F00A4',
+        'dark-primary-container': '#4338CA',
+        'dark-on-primary-container': '#E3DFFF',
+        'dark-secondary': '#C3C0FF',
+        'dark-on-secondary': '#2C2961',
+        'dark-secondary-container': '#42407A',
+        'dark-on-secondary-container': '#E3DFFF',
+        'dark-tertiary': '#FFB597',
+        'dark-on-tertiary': '#591D00',
+        'dark-tertiary-container': '#8F3400',
+        'dark-on-tertiary-container': '#FFDBCD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#13121B',
+        'dark-on-background': '#E4E1ED',
+        'dark-surface': '#13121B',
+        'dark-surface-dim': '#13121B',
+        'dark-surface-bright': '#393842',
+        'dark-surface-container-lowest': '#0E0D15',
+        'dark-surface-container-low': '#1B1B23',
+        'dark-surface-container': '#1F1F27',
+        'dark-surface-container-high': '#2A2932',
+        'dark-surface-container-highest': '#35343D',
+        'dark-on-surface': '#E4E1ED',
+        'dark-surface-variant': '#464554',
+        'dark-on-surface-variant': '#C7C4D7',
+        'dark-outline': '#918FA0',
+        'dark-outline-variant': '#464554',
+        'dark-inverse-surface': '#E4E1ED',
+        'dark-inverse-on-surface': '#302F39',
+        'dark-inverse-primary': '#5148D7',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.64px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.72px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.56px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.36px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.24px', fontWeight: '600' }],
+        'headline-sm': ['16px', { lineHeight: '24px', letterSpacing: '-0.16px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Mulish:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex">
+
+  <!-- Persistent Left Sidebar (identical shell to Dashboard) -->
+  <aside class="hidden lg:flex lg:flex-col lg:w-60 lg:shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant justify-between">
+    <div class="p-gutter-md flex flex-col gap-gutter-lg">
+      <!-- Brand -->
+      <a href="#" class="flex items-center gap-gutter-sm px-2 py-1 text-light-on-surface">
+        <span class="w-7 h-7 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">badge</span>
+        </span>
+        <span class="font-headline text-headline-sm tracking-tight">Skill Card</span>
+      </a>
+
+      <!-- Primary Navigation -->
+      <nav class="flex flex-col gap-1" aria-label="Sidebar navigation">
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2 rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">dashboard</span>
+          <span>Overview</span>
+        </a>
+        <a href="#" class="flex items-center justify-between px-3 py-2 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-lg" aria-current="page">
+          <span class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">style</span>
+            <span>My Skill Cards</span>
+          </span>
+          <span class="font-mono text-mono-sm bg-light-surface-container-lowest px-1.5 py-0.5 rounded-full text-light-on-primary-container tabular-nums">18</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2 rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">folder_code</span>
+          <span>Projects</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2 rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">workspace_premium</span>
+          <span>Certifications</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2 rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">military_tech</span>
+          <span>Achievements</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2 rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">route</span>
+          <span>Learning Journey</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2 rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">recommend</span>
+          <span>Endorsements</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2 rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">public</span>
+          <span>Public Profile</span>
+        </a>
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2 rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">settings</span>
+          <span>Settings</span>
+        </a>
+      </nav>
+    </div>
+
+    <!-- User Identity Footer -->
+    <div class="p-gutter-md border-t border-light-outline-variant">
+      <div class="flex items-center gap-gutter-sm p-2 rounded bg-light-surface-container-low">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAzCmHlaq97i5HOs95LE4_qHDVCSm_joLGcOuLlLjnhFel-SSzYh2gQ8HTPnuMBMlKcp4UomOs8arjgchc3suMxOFYScY0pOB1oUzuKy98xy1RMdZmIK8j06wd8RbsWQdy5mNlKp2cSTXdqrH8opKnB1WYfXuiN_oqKXzThwujbVJKAlnOx4r8FRsamWsQpqeXqHHnN-m1UXvV9Lr3-4zglehH81-1VzK24LmlBi0wv0m8lX9ez" alt="Amrit Sharma" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="befafe2fb8d831f0===../../images/avatar_amrit.jpg">
+        <div class="min-w-0">
+          <p class="font-label text-label-lg text-light-on-surface truncate">Amrit Sharma</p>
+          <p class="font-mono text-mono-sm text-light-on-surface-variant truncate">@amrit</p>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Workspace Column -->
+  <div class="flex-1 flex flex-col min-w-0 min-h-screen">
+    <!-- Top Header Bar (identical shell to Dashboard) -->
+    <header class="sticky top-0 z-20 h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md lg:px-gutter-xl flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm flex-1 max-w-md">
+        <button type="button" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-headline-md">menu</span>
+        </button>
+        <!-- COMPONENT: input-field-search -->
+        <label data-component-id="input-field-search" data-component-type="input-field" data-component-variant="search" class="relative flex items-center w-full">
+          <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Search skills, projects, or certifications</span>
+          <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-headline-sm pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search skills, projects, or certs..." class="w-full pl-9 pr-3 py-1.5 rounded bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary outline-none transition-colors duration-state-change">
+        </label>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications" class="relative inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm">notifications</span>
+          <span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-light-primary"></span>
+        </button>
+
+        <button type="button" aria-label="Help and documentation" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm">help</span>
+        </button>
+
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAzCmHlaq97i5HOs95LE4_qHDVCSm_joLGcOuLlLjnhFel-SSzYh2gQ8HTPnuMBMlKcp4UomOs8arjgchc3suMxOFYScY0pOB1oUzuKy98xy1RMdZmIK8j06wd8RbsWQdy5mNlKp2cSTXdqrH8opKnB1WYfXuiN_oqKXzThwujbVJKAlnOx4r8FRsamWsQpqeXqHHnN-m1UXvV9Lr3-4zglehH81-1VzK24LmlBi0wv0m8lX9ez" alt="Amrit Sharma" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant ml-1" data-stitch-original-src="befafe2fb8d831f0===../../images/avatar_amrit.jpg">
+      </div>
+    </header>
+
+    <!-- Main Skill Cards Collection Content -->
+    <main class="flex-1 p-gutter-md lg:p-gutter-xl max-w-6xl w-full mx-auto flex flex-col gap-gutter-lg">
+      <!-- Page Header -->
+      <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface">My Skill Cards</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-1">7 core cards shown · Click any card to inspect linked projects, certifications, and timeline.</p>
+        </div>
+        <!-- COMPONENT: button-with-icon -->
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-accent transition-colors duration-state-change w-fit">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Create New Skill Card</span>
+        </button>
+      </section>
+
+      <!-- Filters, Sort, and Grid/List View Controls -->
+      <section class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+        <!-- Category Filter Chips -->
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter by category">
+          <button type="button" class="px-3 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">All (7)</button>
+          <button type="button" class="px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors">Backend</button>
+          <button type="button" class="px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors">Frontend</button>
+          <button type="button" class="px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors">Computer Science</button>
+          <button type="button" class="px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors">Database</button>
+          <button type="button" class="px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors">Design</button>
+        </div>
+
+        <!-- Sort & View Mode Toggle -->
+        <div class="flex items-center gap-gutter-sm">
+          <label class="flex items-center gap-2">
+            <span class="font-label text-label-md text-light-on-surface-variant">Sort:</span>
+            <select class="py-1.5 pl-3 pr-8 rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option>Proficiency (High to Low)</option>
+              <option>Recently Updated</option>
+              <option>Most Projects</option>
+              <option>Alphabetical</option>
+            </select>
+          </label>
+
+          <div class="inline-flex rounded border border-light-outline-variant bg-light-surface-container-lowest p-0.5" role="group" aria-label="View mode">
+            <button id="btn-grid-view" type="button" aria-label="Grid view" class="px-2 py-1 rounded-sm bg-light-primary-container text-light-on-primary-container">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">grid_view</span>
+            </button>
+            <button id="btn-list-view" type="button" aria-label="List view" class="px-2 py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">view_list</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Collectible Skill Cards Grid (all 7 requested skills) -->
+      <section id="skill-cards-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+        <!-- 1. Java Programming -->
+        <a href="#" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded-lg p-gutter-lg shadow-sm transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">terminal</span>
+              </div>
+              <div>
+                <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">Java Programming</h2>
+                <p class="font-label text-label-md text-light-on-surface-variant">Backend Systems</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">
+              <span class="material-symbols-outlined text-body-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+              <span>Verified</span>
+            </span>
+          </header>
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant">Advanced · 4.2 yrs</span>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums">92%</span>
+            </div>
+            <div class="w-full h-1.5 bg-light-surface-container rounded-full overflow-hidden">
+              <div class="h-full bg-light-primary rounded-full" style="width: 92%"></div>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-md text-light-on-surface-variant">6 projects · 2 certs</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Dec 2026</span>
+          </footer>
+        </a>
+
+        <!-- 2. Python -->
+        <a href="#" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded-lg p-gutter-lg shadow-sm transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">code</span>
+              </div>
+              <div>
+                <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">Python</h2>
+                <p class="font-label text-label-md text-light-on-surface-variant">Backend &amp; Automation</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">
+              <span class="material-symbols-outlined text-body-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+              <span>Verified</span>
+            </span>
+          </header>
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant">Advanced · 3.5 yrs</span>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums">88%</span>
+            </div>
+            <div class="w-full h-1.5 bg-light-surface-container rounded-full overflow-hidden">
+              <div class="h-full bg-light-primary rounded-full" style="width: 88%"></div>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-md text-light-on-surface-variant">5 projects · 1 cert</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Nov 2026</span>
+          </footer>
+        </a>
+
+        <!-- 3. Data Structures & Algorithms -->
+        <a href="#" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded-lg p-gutter-lg shadow-sm transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">hub</span>
+              </div>
+              <div>
+                <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">Data Structures &amp; Algorithms</h2>
+                <p class="font-label text-label-md text-light-on-surface-variant">Computer Science</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">
+              <span class="material-symbols-outlined text-body-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+              <span>Verified</span>
+            </span>
+          </header>
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant">Expert · 5.0 yrs</span>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums">95%</span>
+            </div>
+            <div class="w-full h-1.5 bg-light-surface-container rounded-full overflow-hidden">
+              <div class="h-full bg-light-primary rounded-full" style="width: 95%"></div>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-md text-light-on-surface-variant">4 projects · 2 certs</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Dec 2026</span>
+          </footer>
+        </a>
+
+        <!-- 4. React.js -->
+        <a href="#" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded-lg p-gutter-lg shadow-sm transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">web</span>
+              </div>
+              <div>
+                <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">React.js</h2>
+                <p class="font-label text-label-md text-light-on-surface-variant">Frontend Architecture</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">
+              <span class="material-symbols-outlined text-body-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+              <span>Verified</span>
+            </span>
+          </header>
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant">Advanced · 3.1 yrs</span>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums">90%</span>
+            </div>
+            <div class="w-full h-1.5 bg-light-surface-container rounded-full overflow-hidden">
+              <div class="h-full bg-light-primary rounded-full" style="width: 90%"></div>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-md text-light-on-surface-variant">7 projects · 1 cert</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Dec 2026</span>
+          </footer>
+        </a>
+
+        <!-- 5. Node.js -->
+        <a href="#" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded-lg p-gutter-lg shadow-sm transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">dns</span>
+              </div>
+              <div>
+                <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">Node.js</h2>
+                <p class="font-label text-label-md text-light-on-surface-variant">Backend APIs</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">
+              <span class="material-symbols-outlined text-body-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+              <span>Verified</span>
+            </span>
+          </header>
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant">Intermediate · 2.4 yrs</span>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums">82%</span>
+            </div>
+            <div class="w-full h-1.5 bg-light-surface-container rounded-full overflow-hidden">
+              <div class="h-full bg-light-primary rounded-full" style="width: 82%"></div>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-md text-light-on-surface-variant">4 projects · 1 cert</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Oct 2026</span>
+          </footer>
+        </a>
+
+        <!-- 6. MongoDB -->
+        <a href="#" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded-lg p-gutter-lg shadow-sm transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-surface-container text-light-on-surface flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">database</span>
+              </div>
+              <div>
+                <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">MongoDB</h2>
+                <p class="font-label text-label-md text-light-on-surface-variant">Database Systems</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm shrink-0">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">schedule</span>
+              <span>In Progress</span>
+            </span>
+          </header>
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant">Intermediate · 2.0 yrs</span>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums">76%</span>
+            </div>
+            <div class="w-full h-1.5 bg-light-surface-container rounded-full overflow-hidden">
+              <div class="h-full bg-light-primary rounded-full" style="width: 76%"></div>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-md text-light-on-surface-variant">3 projects · 0 certs</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Sep 2026</span>
+          </footer>
+        </a>
+
+        <!-- 7. UI/UX Design -->
+        <a href="#" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded-lg p-gutter-lg shadow-sm transition-colors duration-state-change flex flex-col justify-between gap-gutter-md h-full">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-tertiary-container text-light-on-tertiary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">design_services</span>
+              </div>
+              <div>
+                <h2 class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">UI/UX Design</h2>
+                <p class="font-label text-label-md text-light-on-surface-variant">Product Design</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm shrink-0">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">schedule</span>
+              <span>In Progress</span>
+            </span>
+          </header>
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant">Intermediate · 1.8 yrs</span>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums">74%</span>
+            </div>
+            <div class="w-full h-1.5 bg-light-surface-container rounded-full overflow-hidden">
+              <div class="h-full bg-light-primary rounded-full" style="width: 74%"></div>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-md text-light-on-surface-variant">3 projects · 0 certs</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Nov 2026</span>
+          </footer>
+        </a>
+
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var gridBtn = document.getElementById('btn-grid-view');
+      var listBtn = document.getElementById('btn-list-view');
+      var container = document.getElementById('skill-cards-container');
+      if (!gridBtn || !listBtn || !container) return;
+
+      gridBtn.addEventListener('click', function () {
+        container.classList.remove('grid-cols-1');
+        container.classList.add('grid-cols-1', 'md:grid-cols-2', 'lg:grid-cols-3');
+        gridBtn.className = 'px-2 py-1 rounded-sm bg-light-primary-container text-light-on-primary-container';
+        listBtn.className = 'px-2 py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface';
+      });
+
+      listBtn.addEventListener('click', function () {
+        container.classList.remove('md:grid-cols-2', 'lg:grid-cols-3');
+        container.classList.add('grid-cols-1');
+        listBtn.className = 'px-2 py-1 rounded-sm bg-light-primary-container text-light-on-primary-container';
+        gridBtn.className = 'px-2 py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface';
+      });
+    })();
+  </script>
+
+
+
+</body></html>
